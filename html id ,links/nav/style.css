@@ -1,0 +1,67 @@
+/* BODY */
+/* ✔️ Selects the entire webpage
+✔️ Styles applied here affect everything inside the page */
+body {
+    /* Sets the background color of the page #f2f2f2 is a light grey color */
+    background-color: #f2f2f2;
+    /*  Sets the font style uses Arial If Arial is unavailable → uses any sans-serif font */
+    font-family: Arial, sans-serif;
+}
+
+/* CONTAINER CLASS */
+.container {
+    width: 350px;
+    background-color: white;
+    /* Space inside the container Pushes content away from edges */
+    padding: 20px;
+    margin: 100px auto;
+    border-radius: 5px;
+}
+
+/* ID FOR TITLE */
+#page-title {
+    text-align: center;
+    color: #333;
+}
+
+/* FORM LABEL CLASS */
+.label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* INPUT CLASS */
+.input-box {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+/* LOGIN BUTTON ID */
+#login-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* REGISTER BUTTON ID */
+#register-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* LINK TEXT CLASS */
+.link-text {
+    text-align: center;
+    margin-top: 15px;
+}
